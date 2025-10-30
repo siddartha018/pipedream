@@ -7,7 +7,7 @@
   "types": "dist/index.d.ts",
   "scripts": {
     "prebuild": "rm -rf dist",
-    "build": "tsc",
+    "build": "node init && tsc",
     "test": "npm run build && jest"
   },
   "author": "Pipedream Team",
