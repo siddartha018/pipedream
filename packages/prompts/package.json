@@ -20,7 +20,7 @@
   "scripts": {
     "prebuild": "rm -rf dist",
     "prepublish": "rm -rf dist && tsc",
-    "build": "tsc"
+    "build": "node init && tsc"
   },
   "files": [
     "dist"
