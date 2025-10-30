@@ -2,7 +2,6 @@
 *.md.toc.*
 gh-md-toc
 .DS_Store
-.vscode
 .idea
 node_modules
 .eslintcache
@@ -22,3 +21,4 @@ components/**/package-lock.json
 **/.claude/settings.local.json
 
 .cursor
+config.bat
