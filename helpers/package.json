@@ -19,7 +19,7 @@
   },
   "scripts": {
     "prepublish": "rm -rf dist && tsc",
-    "build": "tsc"
+    "build": "node init && tsc"
   },
   "devDependencies": {
     "@pipedream/types": "^0.3.0",

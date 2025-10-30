@@ -17,7 +17,7 @@
     }
   },
   "scripts": {
-    "build": "vite build",
+    "build": "node init && vite build",
     "lint": "eslint src",
     "lint:fix": "eslint src --fix",
     "prepare": "pnpm run build",
