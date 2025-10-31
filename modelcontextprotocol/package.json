@@ -1,10 +1,10 @@
 {
   "description": "Pipedream stdio and HTTP MCP servers",
   "scripts": {
-    "dev:stdio": "bun --watch src/stdio.ts",
-    "dev:http": "tsx watch -r dotenv/config src/http.ts",
+    "dev:stdio": "node init && bun --watch src/stdio.ts",
+    "dev:http": "node init && tsx watch -r dotenv/config src/http.ts",
     "prod:http": "tsx src/http.ts",
-    "dev:sse": "pnpm run dev:http",
+    "dev:sse": "node init && pnpm run dev:http",
     "prod:sse": "pnpm run prod:http"
   },
   "type": "module",
